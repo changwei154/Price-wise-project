@@ -35,3 +35,6 @@ The source observations end in 2011. The app flags low transaction counts (10 or
 | Sarvin Kalantari bengar | [skalantaribengar@eada.net](mailto:skalantaribengar@eada.net) |
 | Sean Addison Smyth | [saddisonsmyth@eada.net](mailto:saddisonsmyth@eada.net) |
 | Lila Carolina Emelinckx | [lemelinckx@eada.net](mailto:lemelinckx@eada.net) |
+
+> [!NOTE]
+> **Project scope clarification:** During early planning, we explored whether the historical retail data could help predict how price changes affect sales. After reviewing the available data, we refined the project into a pricing decision-support tool. The dataset provides historical price references, while price-change scenarios use clearly stated assumptions. This keeps the app’s results aligned with what the data can support.
