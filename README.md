@@ -8,7 +8,7 @@ Requires Python 3.10 or newer. No third-party packages or internet connection ar
 
 1. Keep `app.py`, `pricing.py`, `products.json`, and `index.html` together.
 2. Run `python app.py` from this folder.
-3. Open `http://127.0.0.1:8765` in a browser.
+3. Open `http://127.0.0.1:8765` in a browser. If that port is busy, run `python app.py --port 8766` and open the matching address.
 4. Stop the local server with Ctrl+C.
 
 ## Pricing logic
